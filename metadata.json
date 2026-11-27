@@ -1,0 +1,8 @@
+{
+  "name": "PNV Traders",
+  "description": "PNV Traders — Authentic Kerala Provisions, Spices & Wholesale Trade Storefront",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
